@@ -13,6 +13,8 @@ As a user, the first step is to introduce your credentials. The format of these 
 	 * 2 - Entity
 	 * 3 - Sensor
 
+![alt text](https://github.com/Arquisoft/Agents_i2b/blob/app_captions/captions/agent_info.png)
+
 ## Main page
 
 Once logged in, a main window will be shown to the user with its most remarkable information:
