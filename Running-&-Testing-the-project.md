@@ -10,7 +10,7 @@ In order to launch the main module, clone the repository into your machine and g
 
 ### Testing
 
-In case you need to run the suite of test of the application, instead of the command above, use:
+In case you need to run the suite of tests of the application, instead of the command above, use:
 
 > __mvn test__
 
