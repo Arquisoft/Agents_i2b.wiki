@@ -4,7 +4,7 @@ As an user, you may use the web user interface to operate. The workflow of the w
 
 ## Log in
 
-As a user, the first step is to introduce your credentials. The format of these has been explained in previous entries (link).
+As a user, the first step is to introduce your credentials. The format of these has been explained in [previous entries](https://github.com/Arquisoft/Agents_i2b/wiki/REST-Requests "REST requests").
 
 * User name
 * Password
